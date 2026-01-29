@@ -1,0 +1,72 @@
+{
+  "name": "ScanFlow - Scanner & Historique",
+  "short_name": "ScanFlow",
+  "description": "Application de scan de codes-barres et QR codes avec historique et mode hors-ligne",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#3B82F6",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%233B82F6' width='192' height='192' rx='48'/><path fill='white' d='M48 48h32v32H48zm64 0h32v32h-32zM48 112h32v32H48zm64 0h32v32h-32z'/><path fill='white' d='M96 48h16v96H96z'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%233B82F6' width='512' height='512' rx='128'/><path fill='white' d='M128 128h96v96h-96zm160 0h96v96h-96zM128 288h96v96h-96zm160 0h96v96h-96z'/><path fill='white' d='M256 128h48v256h-48z'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230F172A' width='540' height='720'/><text x='270' y='360' font-family='Arial' font-size='24' fill='white' text-anchor='middle'>ScanFlow Scanner</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scanner",
+      "short_name": "Scan",
+      "description": "Lancer le scanner de codes",
+      "url": "/?view=scanner",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%233B82F6' width='96' height='96' rx='24'/><path fill='white' d='M24 24h16v16H24zm32 0h16v16H56zM24 56h16v16H24zm32 0h16v16H56z'/></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Historique",
+      "short_name": "Historique",
+      "description": "Voir l'historique des scans",
+      "url": "/?view=history",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%2310B981' width='96' height='96' rx='24'/><circle fill='white' cx='48' cy='48' r='24' stroke='white' stroke-width='4' fill='none'/><path fill='white' d='M48 36v12l8 4'/></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "prefer_related_applications": false
+}
